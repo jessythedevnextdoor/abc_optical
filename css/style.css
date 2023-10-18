@@ -1,0 +1,460 @@
+:root {
+  --primary-color: #a7c957;
+  --secondary-color: #366641;
+  --tertiary-color: #f2e8cf;
+}
+
+body {
+  margin: 0;
+  font-size: 1rem;
+  font-family: "Quicksand", sans-serif, Arial, Helvetica;
+  background-color: var(--primary-color);
+}
+
+h1 {
+  font-size: 3.75em;
+}
+
+h2 {
+  font-size: 1.875em;
+}
+
+h3 {
+  font-size: 1.563em;
+}
+
+p {
+  font-size: 1.25em;
+}
+
+li {
+  font-size: 1em;
+}
+
+a {
+  font-size: 1.125em;
+  color: #366641;
+}
+
+a:hover {
+  color: #bc4749;
+}
+
+section:nth-of-type(1),
+section:nth-of-type(2),
+section:nth-of-type(3),
+section:nth-of-type(4),
+section:nth-of-type(5),
+section:nth-of-type(6) {
+  min-height: 100vh;
+  overflow: hidden;
+}
+
+section:nth-of-type(1) > a:last-child {
+  display: none;
+}
+
+section:nth-of-type(7) > article {
+  display: none;
+}
+
+section:nth-of-type(2) > article,
+section:nth-of-type(3) > article,
+section:nth-of-type(4) > article,
+section:nth-of-type(5) > article,
+section:nth-of-type(6) > article {
+  padding-top: 4em;
+}
+
+header > nav {
+  background-color: white;
+  width: 100vw;
+  position: fixed;
+}
+
+header > nav > a:not(img) {
+  padding-left: 1em;
+  color: #366641;
+  text-align: center;
+}
+
+header > nav > a:active,
+header > nav > a:hover {
+  color: #bc4749;
+}
+
+header > nav > a:last-child {
+  display: none;
+}
+
+header > nav > a:first-child {
+  text-decoration: none;
+}
+
+header > nav > a > img {
+  width: 5em;
+  padding-top: 0.6em;
+}
+
+section:nth-of-type(1) {
+  column-count: 2;
+  column-gap: 2em;
+}
+
+section:nth-of-type(1) > article {
+  display: inline-block;
+  width: 100%;
+  box-sizing: border-box;
+  break-inside: avoid;
+}
+
+section:nth-of-type(1) > article:nth-of-type(1) {
+  padding-top: 4em;
+  padding-left: 2em;
+}
+
+section:nth-of-type(1) > article:nth-of-type(2) {
+  padding-top: 4em;
+}
+
+section:nth-of-type(1) > article:nth-of-type(1) > img {
+  border-radius: 1em;
+  min-width: 70%;
+  max-width: 75%;
+  margin-top: 2em;
+}
+
+section:nth-of-type(1) > article:nth-of-type(2) > img {
+  border-radius: 1em;
+  min-width: 75%;
+  max-width: 80%;
+  margin-top: 0.5em;
+}
+
+section:nth-of-type(1) > article:nth-of-type(1) > a {
+  display: block;
+}
+
+section:nth-of-type(1) > article:nth-of-type(2) > p {
+  margin: 0 auto;
+}
+
+section:nth-of-type(1) > article:nth-of-type(2) > h4 {
+  margin-top: 0.5em;
+  margin-bottom: 0.5em;
+}
+
+section:nth-of-type(1) > article:nth-of-type(2) > p > span > a {
+  color: #366631;
+  background-color: #f2e8cf9c;
+  text-align: center;
+  padding: 0.2em 0.4em;
+  border: 0.1em solid #f2e8cf;
+  border-radius: 0.2em;
+  margin-left: 2em;
+}
+
+/* SERVICES */
+
+section:nth-of-type(2) article > a {
+  display: block;
+  color: #f2e8cf;
+  background-color: #366631;
+  text-align: center;
+  padding: 0.2em 0.4em;
+  border: 0.1em solid #366631;
+  border-radius: 0.2em;
+  width: 4em;
+}
+
+section:nth-of-type(2) {
+  background-image: url("/img/red-glasses-child-red-hair.jpeg");
+  background-position: center;
+  background-size: cover;
+}
+
+section:nth-of-type(2) > article > h2 {
+  display: block;
+  margin: 0 auto;
+  margin-top: 2em;
+  text-align: center;
+  color: #f2e8cf;
+  text-shadow: 1px 1px 1.5px #366631;
+}
+
+section:nth-of-type(2) > article > ul {
+  margin: 0 auto;
+  border-radius: 2em;
+  background-color: #f2e8cfc4;
+  padding: 1em;
+  width: 30em;
+}
+
+section:nth-of-type(2) > article > ul > li {
+  list-style-type: none;
+  text-align: left;
+  padding: 0.3em;
+  color: #366641;
+}
+
+section:nth-of-type(2) > article > ul > li:hover {
+  background-color: #366641;
+  color: #f2e8cfc4;
+}
+
+/* PRODUCTS */
+
+section:nth-of-type(3) > article {
+  text-align: center;
+  color: #366641;
+}
+
+section:nth-of-type(3) > article > p {
+  margin: 0;
+}
+
+section:nth-of-type(3) > article > img {
+  width: 10em;
+}
+
+section:nth-of-type(4) {
+  background-image: url("/img/woman-holding-eyeglasses.jpg");
+  background-position: center;
+  background-size: cover;
+}
+
+section:nth-of-type(4) > article {
+  text-align: center;
+  color: #366641;
+}
+
+section:nth-of-type(4) > article > figure > img {
+  margin: 0 auto;
+  max-width: 20%;
+  border-radius: 2em;
+  background-color: #f2e8cf;
+}
+
+section:nth-of-type(4) > article > figure > figcaption {
+  font-size: 1.125em;
+  padding: 1em;
+}
+
+section:nth-of-type(4) > article > figure > p {
+  margin: 0 auto;
+  max-width: 18em;
+  min-width: 10em;
+  padding: 0.3em;
+  border-radius: 2em;
+  background-color: #f2e8cfe1;
+}
+
+/* OUR STORY */
+
+section:nth-of-type(5) > a {
+  display: none;
+}
+
+section:nth-of-type(5) > article {
+  text-align: center;
+  color: #366641;
+}
+
+section:nth-of-type(5) > article > img {
+  border-radius: 2em;
+  min-width: 30%;
+  max-width: 38%;
+}
+
+section:nth-of-type(5) > article > p {
+  width: 91%;
+  line-height: 2em;
+  margin: 0 auto;
+  padding: 1em;
+}
+
+/*  THE TEAM */
+
+section:nth-of-type(6) > article {
+  text-align: center;
+  color: #366641;
+}
+
+section:nth-of-type(6) > article > img {
+  border-radius: 2em;
+  min-width: 21%;
+  max-width: 22%;
+}
+
+section:nth-of-type(6) > article > p {
+  width: 65%;
+  margin: 0 auto;
+}
+
+section:nth-of-type(6) > footer > article {
+  column-count: 2;
+  column-gap: 2em;
+  text-align: center;
+}
+
+section:nth-of-type(6) > footer > article > article {
+  display: inline-block;
+  width: 100%;
+  box-sizing: border-box;
+  break-inside: avoid;
+}
+
+section:nth-of-type(6) {
+  background-image: url("/img/ophthalmologist-with-child.jpg");
+  background-position: center;
+  background-size: cover;
+}
+
+section:nth-of-type(7) > footer {
+  position: sticky;
+}
+
+section:nth-of-type(7) > footer > article > article > ul > li {
+  list-style-type: none;
+  display: inline-block;
+}
+
+section:nth-of-type(7) > footer > aside {
+  display: block;
+  margin: 0 auto;
+}
+
+section:nth-of-type(7) > footer > aside > p {
+  display: block;
+  margin: 0 auto;
+}
+
+section:nth-of-type(7) > footer > article > article > h4 {
+  margin-top: 0.2em;
+  margin-left: 2.5em;
+}
+
+section:nth-of-type(7) > footer > aside {
+  text-align: center;
+}
+
+@media screen and (max-width: 465px) {
+  header > nav > a:last-child {
+    display: inline;
+  }
+
+  section:nth-of-type(1) {
+    column-count: 1;
+    column-gap: 0;
+  }
+
+  section:nth-of-type(1) > a:last-child {
+    display: inline;
+    margin-left: 2em;
+    text-align: left;
+    padding: 0.6em;
+    background-color: #f2e8cfac;
+    border-radius: 0.8em;
+    border: 2px solid #f2e8cf;
+  }
+
+  section:nth-of-type(1) > article:nth-of-type(2) * {
+    display: none;
+  }
+
+  section:nth-of-type(1) > article:nth-of-type(1) > p {
+    max-width: 88%;
+  }
+
+  section:nth-of-type(1) > article:nth-of-type(1) > img {
+    max-width: 40%;
+    min-width: 70%;
+  }
+  /* SERVICES */
+
+  section:nth-of-type(2) > article > ul {
+    max-width: 17em;
+  }
+
+  section:nth-of-type(2) > article > h2 {
+    display: block;
+    margin: 0.5em;
+    text-align: center;
+    color: #f2e8cf;
+    text-shadow: 1px 1px 1.5px #366631;
+  }
+
+  section:nth-of-type(4) > article {
+    text-align: center;
+    color: #366641;
+  }
+
+  section:nth-of-type(4) > article > figure > img {
+    margin: 0 auto;
+    max-width: 50%;
+    border-radius: 2em;
+    background-color: #f2e8cf;
+  }
+
+  section:nth-of-type(5) > article > p {
+    width: 92%;
+    line-height: 1.6em;
+  }
+
+  section:nth-of-type(5) > article > img {
+    border-radius: 2em;
+    max-width: 80%;
+  }
+
+  section:nth-of-type(6) > article > img {
+    border-radius: 2em;
+    min-width: 18%;
+    max-width: 48%;
+  }
+
+  section:nth-of-type(6) > article > p {
+    width: 25%;
+    margin: 0 auto;
+  }
+
+  section:nth-of-type(7) {
+    min-height: 100vh;
+  }
+
+  section:nth-of-type(7) > article > h2 {
+    padding-top: 2.5em;
+  }
+
+  section:nth-of-type(7) h4 {
+    margin-top: 0.5em;
+  }
+
+  section:nth-of-type(7) > article {
+    display: block;
+    margin: 0 auto;
+    text-align: center;
+  }
+
+  section:nth-of-type(7) > article > img {
+    border-radius: 1em;
+    min-width: 58%;
+    max-width: 58%;
+    margin-top: 0.5em;
+  }
+
+  section:nth-of-type(7) > footer > article > article > ul > li {
+    list-style-type: none;
+    display: inline-block;
+    padding-right: 1.6em;
+  }
+
+  section:nth-of-type(7) > footer > aside {
+    display: block;
+    margin: 0 auto;
+  }
+
+  section:nth-of-type(7) > footer > aside > p {
+    display: block;
+    margin: 0 auto;
+  }
+}
